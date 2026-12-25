@@ -14,7 +14,7 @@ for code,g in nav.groupby("amfi_code"):
     "max_drawdown_pct":dd.min()*100})
 df=pd.DataFrame(rows)
 try:
-    fm=pd.read_csv("data/processed/fund_master_clean.csv")
+    fm=pd.read_csv("data/processed/01_fund_master_clean.csv")
     name=[c for c in fm.columns if "scheme" in c or "fund_name" in c][0]
     df=df.merge(fm[["amfi_code",name]],on="amfi_code",how="left")
 except Exception as e: print("Name merge skipped",e)
