@@ -20,3 +20,10 @@ Fetched live NAV for 6 large cap schemes using mfapi.in API.
 ## How to Run
 python data_ingestion.py
 python live_nav_fetch.py
+python data_cleaning.py
+python eda_analysis.py
+python performance_analytics.py
+python advanced_analytics.py
+python make_final_report.py
+python make_pdf.py
+python make_ppt.py
