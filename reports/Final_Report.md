@@ -7,7 +7,7 @@ Analyse mutual fund performance, investor behaviour, SIP trends and risk metrics
 - Cleaned fund master, NAV history, transactions and holdings data
 - Loaded data into SQLite and ran SQL queries
 - Python (Pandas, NumPy, Matplotlib) for EDA and performance analytics
-- Excel dashboard for KPI visualisation
+- Power BI dashboard for KPI visualisation
 
 ## 3. Fund Performance
 # Fund Performance Findings
@@ -79,5 +79,5 @@ Punjab leads in SIP amount with average SIP around Rs 11,018. Risk-adjusted metr
 ## 8. Deliverables
 - Cleaned datasets and SQLite database
 - SQL queries, EDA charts, performance and risk metrics
-- Excel dashboard (dashboard/dashboard_data.xlsx)
+-  Power BI dashboard (dashboard/dashboard_data.xlsx)
 - This final report
